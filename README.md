@@ -19,19 +19,19 @@ The analysis evaluates how variables like density, radius, and mass impact the t
 
 ### Freefall Data
 *These graphs simply show how drop time relates to the drop height of each material and radius.*
-![Freefall Data](images/freefall_data.png)
+![Freefall Data](freefall_data.png)
 
 ### Correlation Matrix
 *The Pearson Correlation Matrix shows the relationships between all continuous variables in the dataset.*
-![Correlation Matrix](images/Pearson_corr_matrix.png)
+![Correlation Matrix](Pearson_corr_matrix.png)
 
 ### Model Fit (Silicon Carbide)
 *Comparison of actual measured drop times versus predicted drop times using Multiple Linear Regression.*
-![Silicon Carbide Regression Fit](images/silicon_carbide.png)
+![Silicon Carbide Regression Fit](silicon_carbide.png)
 
 ### Residuals Plot
 *Graph displaying the residuals as a function of time*
-![Residuals](images/Residuals_freefall.png)
+![Residuals](Residuals_freefall.png)
 
 ### Model Performance
 The models achieved the following performance metrics:
