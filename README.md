@@ -1,8 +1,4 @@
 # freefall-linear-regression
-Linear regression analysis of objects freefall data. Looking into multiple linear regression, stochastic gradient descent, residuals and Pearson correlation matrices. 
-
-# Freefall Regression Analysis
-
 This repository contains a Python-based analysis of experimental freefall data. The project cleans raw material drop data, performs exploratory data analysis (EDA), and applies multiple machine learning models (Multiple Linear Regression and Stochastic Gradient Descent) to predict the time of fall based on physical parameters.
 
 ## Usage
